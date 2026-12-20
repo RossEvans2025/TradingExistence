@@ -1019,33 +1019,30 @@ footer {
   transform: translateY(-1px);
 }
 </style>
-  <script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@graph":[
-    {
-      "@type":"Book",
-      "@id":"https://www.tradingexistence.com/#awakening",
-      "name":"Trading Existence: Awakening",
-      "author":{
-        "@type":"Person",
-        "name":"Ross Evans"
-      },
-      "genre":[
-        "Epic Fantasy",
-        "Science Fantasy"
-      ],
-      "url":"https://www.tradingexistence.com/",
-      "image":"https://www.tradingexistence.com/assets/awakening-cover-web.jpg"
-    },
-    {
-      "@type":"WebSite",
-      "url":"https://www.tradingexistence.com/",
-      "name":"Trading Existence"
+  <style>
+    #shopMenu {
+      width: min(15rem, calc(100vw - 2rem));
+      max-height: 65vh;
+      overflow-y: auto;
     }
-  ]
-}
-</script>
+    #shopMenu .shop-title {
+      display: block;
+      padding: .75rem 1rem .45rem;
+      font-size: .9rem;
+      color: #fff;
+      background: rgba(255,255,255,.08);
+    }
+    #shopMenu > * { flex: none; }
+    #shopMenu a { white-space: normal; }
+    #fractured-realms { scroll-margin-top: 6rem; }
+    @media (max-width: 820px) {
+      #shopMenu { width: 100%; min-width: 0; max-height: 40vh; }
+    }
+    #shopToggle { color: var(--text); }
+    @media (max-width: 940px) {
+      #navMenu[data-open="true"] { max-height: 78vh; overflow-y: auto; }
+    }
+  </style>
 </head>
 
 <body>
@@ -1078,20 +1075,14 @@ footer {
   </button>
 
   <div class="shop-menu" id="shopMenu">
-    <a href="https://a.co/d/023Q6K0U" target="_blank" rel="noopener">
-      Amazon
-    </a>
-
-    <a href="https://books2read.com/tradingexistence/" target="_blank" rel="noopener">
-      Buy Anywhere
-    </a>
-
-    <a href="https://shop.ingramspark.com/b/084?params=bGAeqzWh5ZM20ItimIIazLQ4eXS7ms0ERibxw07NJPp"
-       target="_blank"
-       rel="noopener">
-      Buy From Author
-    </a>
-  </div>
+            <strong class="shop-title">Awakening</strong>
+            <a aria-label="Awakening, Amazon" href="https://a.co/d/023Q6K0U" target="_blank" rel="noopener">Amazon</a>
+            <a aria-label="Awakening, Buy Anywhere" href="https://books2read.com/tradingexistence/" target="_blank" rel="noopener">Buy Anywhere</a>
+            <a aria-label="Awakening, Buy From Author" href="https://shop.ingramspark.com/b/084?params=bGAeqzWh5ZM20ItimIIazLQ4eXS7ms0ERibxw07NJPp" target="_blank" rel="noopener">Buy From Author</a>
+            <strong class="shop-title">Fractured Realms</strong>
+            <a aria-label="Fractured Realms, Amazon, Paperback" href="https://www.amazon.com/dp/B0HVJCSNJN" target="_blank" rel="noopener">Amazon (Paperback)</a>
+            <a aria-label="Fractured Realms, Amazon, Hardcover" href="https://www.amazon.com/dp/B0HVJDD2JG" target="_blank" rel="noopener">Amazon (Hardcover)</a>
+          </div>
 </div>
         <a href="#newsletter" class="cta">Get updates</a>
       </div>
@@ -1141,7 +1132,7 @@ footer {
           </div>
           <div class="mini">
             <div class="label">Status</div>
-            <div class="value">Book 1 Available</div>
+            <div class="value">Books 1 &amp; 2 Available</div>
           </div>
         </div>
       </aside>
@@ -1189,16 +1180,16 @@ footer {
         </article>
 
         <!-- Book 2 -->
-        <article class="card">
-          <span class="pill">Book 2 • In Progress</span>
+        <article class="card" id="fractured-realms">
+          <span class="pill">Book 2 • Available</span>
           <div class="book-cover-frame">
             <img src="assets/Trading Existence Fractured Realms.png" class="book-cover-img" alt="Fractured Realms">
           </div>
           <h3 class="book-title">Trading Existence: Fractured Realms</h3>
           <p>The war between creation and destruction has begun again...</p>
           <div class="row">
-            <a class="link" href="#newsletter">✉️ Get updates</a>
-            <a class="link disabled">📖 Preview (Available now)</a>
+            <a class="link" aria-label="Fractured Realms, Amazon, Paperback" href="https://www.amazon.com/dp/B0HVJCSNJN" target="_blank" rel="noopener">🛒 Amazon (Paperback)</a>
+            <a class="link" aria-label="Fractured Realms, Amazon, Hardcover" href="https://www.amazon.com/dp/B0HVJDD2JG" target="_blank" rel="noopener">🛒 Amazon (Hardcover)</a>
           </div>
         </article>
 
